@@ -1,0 +1,16 @@
+# Build folders
+Debug/
+Release/
+build/
+
+# Object files
+*.o
+*.elf
+*.map
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
